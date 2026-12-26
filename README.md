@@ -57,3 +57,46 @@ vocal-commerce-hackathon/
     │   └── main.jsx
     ├── tailwind.config.js
     └── vite.config.js
+```
+## 1. Clone the repository
+
+- git clone [https://github.com/roh155/vocal-commerce-hackathon.git](https://github.com/roh155/vocal-commerce-hackathon.git)
+- cd vocal-commerce-hackathon
+## 2. Backend Setup
+
+- cd backend
+- npm install
+## Create a .env file inside the backend/ folder and add:
+
+# Code snippet
+PORT=5000
+
+MONGO_URI=your_mongodb_connection_string
+
+JWT_SECRET=your_jwt_secret
+
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+
+CLOUDINARY_API_KEY=your_api_key
+
+CLOUDINARY_API_SECRET=your_api_secret
+
+## Start the backend server:
+
+
+node server.js
+## 3. Frontend Setup
+Open a new terminal:
+
+cd frontend
+npm install
+Create a .env file inside the frontend/ folder and add:
+
+## Code snippet
+VITE_API_URL=http://localhost:5000
+## Start the frontend dev server:
+
+
+npm run dev
+# Author
+Rohit Baheshwar — @roh155
